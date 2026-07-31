@@ -46,9 +46,10 @@ try:
     rows = cur.fetchall()
     for row in rows:
         print(row) 
+    
     print("table created successfully")
     print("data inserted successfully")
-    
+    print(" data fetched successfully ")
 except Exception as error:
     print(error)
 
