@@ -1,9 +1,9 @@
 import psycopg2
 hostname="localhost"
-database = "Demodb"
-port = 5432
-username = "postgres"
-password = "rudranil"
+database = " Database_name "
+port = 5432 
+username = " Your Default Username "
+password = " Your password "
 conn = None
 cur = None
 try:
