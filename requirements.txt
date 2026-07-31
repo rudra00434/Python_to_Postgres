@@ -1,0 +1,4 @@
+psycopg2 binary==2.9.6
+python-dotenv==1.0.0
+pip install psycopg2-binary
+psycopg2==2.9.6
